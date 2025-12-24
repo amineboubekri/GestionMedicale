@@ -1,0 +1,13 @@
+C:\Users\aminb\OneDrive\Bureau\Studies\2025-2026\JEE\GestionMedicale\appointment-service\src\main\java\com\medical\appointment\AppointmentServiceApplication.java
+C:\Users\aminb\OneDrive\Bureau\Studies\2025-2026\JEE\GestionMedicale\appointment-service\src\main\java\com\medical\appointment\dto\AppointmentDTO.java
+C:\Users\aminb\OneDrive\Bureau\Studies\2025-2026\JEE\GestionMedicale\appointment-service\src\main\java\com\medical\appointment\controller\AppointmentController.java
+C:\Users\aminb\OneDrive\Bureau\Studies\2025-2026\JEE\GestionMedicale\appointment-service\src\main\java\com\medical\appointment\entity\Appointment.java
+C:\Users\aminb\OneDrive\Bureau\Studies\2025-2026\JEE\GestionMedicale\appointment-service\src\main\java\com\medical\appointment\dto\DoctorInfoDTO.java
+C:\Users\aminb\OneDrive\Bureau\Studies\2025-2026\JEE\GestionMedicale\appointment-service\src\main\java\com\medical\appointment\repository\AppointmentRepository.java
+C:\Users\aminb\OneDrive\Bureau\Studies\2025-2026\JEE\GestionMedicale\appointment-service\src\main\java\com\medical\appointment\dto\AppointmentDetailDTO.java
+C:\Users\aminb\OneDrive\Bureau\Studies\2025-2026\JEE\GestionMedicale\appointment-service\src\main\java\com\medical\appointment\dto\PatientInfoDTO.java
+C:\Users\aminb\OneDrive\Bureau\Studies\2025-2026\JEE\GestionMedicale\appointment-service\src\main\java\com\medical\appointment\client\PatientServiceClient.java
+C:\Users\aminb\OneDrive\Bureau\Studies\2025-2026\JEE\GestionMedicale\appointment-service\src\main\java\com\medical\appointment\fallback\DoctorServiceFallback.java
+C:\Users\aminb\OneDrive\Bureau\Studies\2025-2026\JEE\GestionMedicale\appointment-service\src\main\java\com\medical\appointment\fallback\PatientServiceFallback.java
+C:\Users\aminb\OneDrive\Bureau\Studies\2025-2026\JEE\GestionMedicale\appointment-service\src\main\java\com\medical\appointment\client\DoctorServiceClient.java
+C:\Users\aminb\OneDrive\Bureau\Studies\2025-2026\JEE\GestionMedicale\appointment-service\src\main\java\com\medical\appointment\service\AppointmentService.java

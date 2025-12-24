@@ -1,0 +1,13 @@
+com\medical\appointment\dto\AppointmentDTO.class
+com\medical\appointment\fallback\PatientServiceFallback.class
+com\medical\appointment\entity\Appointment.class
+com\medical\appointment\dto\AppointmentDetailDTO.class
+com\medical\appointment\client\PatientServiceClient.class
+com\medical\appointment\service\AppointmentService.class
+com\medical\appointment\controller\AppointmentController.class
+com\medical\appointment\AppointmentServiceApplication.class
+com\medical\appointment\client\DoctorServiceClient.class
+com\medical\appointment\dto\DoctorInfoDTO.class
+com\medical\appointment\dto\PatientInfoDTO.class
+com\medical\appointment\fallback\DoctorServiceFallback.class
+com\medical\appointment\repository\AppointmentRepository.class
